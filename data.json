@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "trips": [
     {
       "id": "portimao",
@@ -117,6 +117,14 @@
           "t": "event",
           "text": "Drive to Málaga airport",
           "note": "About 2h30 from the hotel · leave by ~06:15 · drop the car by 09:00 · EW2537 to Stuttgart 09:55"
+        },
+        {
+          "day": "Thu 3 Dec – Fri 4 Dec",
+          "t": "stay",
+          "name": "Sol Malaga Guadalmar",
+          "status": "booked",
+          "ref": "2606713620",
+          "note": "1 night · Sol Room Front Sea View · Flexible Rate"
         }
       ]
     },
@@ -132,16 +140,16 @@
           "day": "Fri 4 Dec",
           "t": "flight",
           "no": "EW2537",
-          "al": "EW",
-          "from": "Malaga",
+          "al": "Eurowings",
+          "from": "Malaga Airport",
           "fc": "AGP",
-          "to": "Stuttgart Terminal 3",
+          "to": "Stuttgart Airport, Terminal 3",
           "tc": "STR",
           "dep": "2026-12-04T09:55:00+01:00",
           "arr": "2026-12-04T12:35:00+01:00",
           "status": "booked",
           "ref": "NJVY7Z",
-          "note": "Eurowings · seat 4A · 23 kg bag · booked by McLaren (CT 9O3PH7)"
+          "note": "Economy · Airbus A321neo · seat 4A"
         },
         {
           "day": "Sat 5 Dec",
