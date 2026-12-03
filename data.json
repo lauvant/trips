@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "trips": [
     {
       "id": "portimao",
@@ -155,6 +155,21 @@
           "day": "Sat 5 Dec",
           "t": "event",
           "text": "Night of Champions · Porsche Development Centre, Weissach"
+        },
+        {
+          "day": "Fri 4 Dec",
+          "t": "flight",
+          "no": "LH1121",
+          "al": "Lufthansa",
+          "from": "Alicante",
+          "fc": "ALC",
+          "to": "Frankfurt am Main Terminal 1",
+          "tc": "FRA",
+          "dep": "2026-12-04T17:55:00+01:00",
+          "arr": "2026-12-04T20:30:00+01:00",
+          "status": "booked",
+          "ref": "8BMUB8",
+          "note": "Lufthansa · Business · Airbus A320 (Sharklets) · kein Sitzplatz · 1 persönlicher Gegenstand, 2 Handgepäck, 1 aufgegebenes Gepäckstück"
         },
         {
           "day": "Sun 6 Dec",
