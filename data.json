@@ -1,166 +1,19 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "trips": [
-    {
-      "id": "portimao",
-      "name": "Test Portimão",
-      "sub": "McLaren · Autódromo Internacional do Algarve",
-      "start": "2026-11-23",
-      "end": "2026-11-26",
-      "people": "",
-      "items": [
-        {
-          "day": "Mon 23 Nov",
-          "t": "flight",
-          "no": "FR2207",
-          "al": "FR",
-          "from": "Valencia",
-          "fc": "VLC",
-          "to": "Seville",
-          "tc": "SVQ",
-          "dep": "2026-11-23T06:05:00+01:00",
-          "arr": "2026-11-23T07:20:00+01:00",
-          "status": "booked",
-          "ref": "DUMMFY",
-          "note": "Ryanair · seat 28D · checked bag 20kg · fast track · priority & 2 cabin bags · booked by McLaren"
-        },
-        {
-          "day": "Mon 23 – Thu 26 Nov",
-          "t": "event",
-          "text": "Rental car Enterprise · Seville airport",
-          "status": "booked",
-          "ref": "1798672941COUNT",
-          "note": "Pick-up Mon 07:30 · drop-off Thu 09:00 · Premium automatic · booked via CT Associates (94IYCK) · ~2h15 drive to Portimão"
-        },
-        {
-          "day": "Mon 23 – Thu 26 Nov",
-          "t": "stay",
-          "name": "Penina Hotel & Golf Resort",
-          "status": "booked",
-          "note": "3 nights · booked by McLaren · Portimão · check-out Thu 26"
-        },
-        {
-          "day": "Tue 24 – Wed 25 Nov",
-          "t": "event",
-          "text": "Test Portimão",
-          "note": "Autódromo Internacional do Algarve · long run Wed 00:00–23:59 (Portugal time)"
-        },
-        {
-          "day": "Thu 26 Nov",
-          "t": "event",
-          "text": "Drive Portimão → Seville airport",
-          "note": "About 2h15 · drop the car at Enterprise by 09:00 Spanish time"
-        },
-        {
-          "day": "Thu 26 Nov",
-          "t": "flight",
-          "no": "FR4816",
-          "al": "FR",
-          "from": "Seville",
-          "fc": "SVQ",
-          "to": "Alicante",
-          "tc": "ALC",
-          "dep": "2026-11-26T09:40:00+01:00",
-          "arr": "2026-11-26T10:55:00+01:00",
-          "status": "booked",
-          "ref": "FZ4JVI",
-          "note": "Ryanair · seat 24D · checked bag 20kg · fast track · priority & 2 cabin bags · booked by McLaren"
-        }
-      ]
-    },
-    {
-      "id": "jerez",
-      "name": "Test Jerez",
-      "sub": "McLaren · Circuito de Jerez",
-      "start": "2026-11-29",
-      "end": "2026-12-04",
-      "people": "",
-      "items": [
-        {
-          "day": "Sun 29 Nov",
-          "t": "flight",
-          "no": "VY1727",
-          "al": "VY",
-          "from": "Valencia",
-          "fc": "VLC",
-          "to": "Seville",
-          "tc": "SVQ",
-          "dep": "2026-11-29T13:05:00+01:00",
-          "arr": "2026-11-29T14:20:00+01:00",
-          "status": "booked",
-          "ref": "TIKMUS",
-          "note": "Vueling · seat 1A · 25 kg bag · booked by McLaren (CT 9NZYIK) · online check-in uses lauren.peel.supplier@corptraveller.co.uk"
-        },
-        {
-          "day": "Sun 29 Nov – Fri 4 Dec",
-          "t": "event",
-          "text": "Rental car Sixt · Seville airport → Málaga airport",
-          "status": "booked",
-          "ref": "9741750141",
-          "note": "Pick-up Sun 14:30 Seville · drop-off Fri 09:00 Málaga T2/T3 arrivals · Compact Elite automatic · booked via CT Associates (9NZYIK) · ~1h Seville → Jerez"
-        },
-        {
-          "day": "Sun 29 Nov – Fri 4 Dec",
-          "t": "stay",
-          "name": "Barceló Montecastillo",
-          "status": "booked",
-          "note": "5 nights · booked by McLaren · Av. de Montecastillo, Km. 6, Jerez · next to the circuit · check-out Fri 4"
-        },
-        {
-          "day": "Mon 30 Nov – Thu 3 Dec",
-          "t": "event",
-          "text": "Test Jerez",
-          "note": "Circuito de Jerez – Ángel Nieto"
-        },
-        {
-          "day": "Fri 4 Dec",
-          "t": "event",
-          "text": "Drive to Málaga airport",
-          "note": "About 2h30 from the hotel · leave by ~06:15 · drop the car by 09:00 · EW2537 to Stuttgart 09:55"
-        },
-        {
-          "day": "Thu 3 Dec – Fri 4 Dec",
-          "t": "stay",
-          "name": "Sol Malaga Guadalmar",
-          "status": "booked",
-          "ref": "2606713620",
-          "note": "1 night · Sol Room Front Sea View · Flexible Rate"
-        }
-      ]
-    },
     {
       "id": "noc",
       "name": "NOC",
       "sub": "Night of Champions · Porsche, Weissach",
       "start": "2026-12-04",
       "end": "2026-12-06",
-      "people": "",
+      "people": "with Jacqueline & Emily",
       "items": [
         {
           "day": "Fri 4 Dec",
           "t": "flight",
-          "no": "EW2537",
-          "al": "Eurowings",
-          "from": "Malaga Airport",
-          "fc": "AGP",
-          "to": "Stuttgart Airport, Terminal 3",
-          "tc": "STR",
-          "dep": "2026-12-04T09:55:00+01:00",
-          "arr": "2026-12-04T12:35:00+01:00",
-          "status": "booked",
-          "ref": "NJVY7Z",
-          "note": "Economy · Airbus A321neo · seat 4A"
-        },
-        {
-          "day": "Sat 5 Dec",
-          "t": "event",
-          "text": "Night of Champions · Porsche Development Centre, Weissach"
-        },
-        {
-          "day": "Fri 4 Dec",
-          "t": "flight",
           "no": "LH1121",
-          "al": "Lufthansa",
+          "al": "LH",
           "from": "Alicante",
           "fc": "ALC",
           "to": "Frankfurt am Main Terminal 1",
@@ -169,7 +22,18 @@
           "arr": "2026-12-04T20:30:00+01:00",
           "status": "booked",
           "ref": "8BMUB8",
-          "note": "Lufthansa · Business · Airbus A320 (Sharklets) · kein Sitzplatz · 1 persönlicher Gegenstand, 2 Handgepäck, 1 aufgegebenes Gepäckstück"
+          "note": "Lufthansa · Business Comfort · 2 cabin bags + 1 checked bag 32 kg · with Jacqueline & Emily (ref 777JUJ)"
+        },
+        {
+          "day": "Fri 4 Dec",
+          "t": "event",
+          "text": "Drive Frankfurt → Stuttgart",
+          "note": "About 2h by car"
+        },
+        {
+          "day": "Sat 5 Dec",
+          "t": "event",
+          "text": "Night of Champions · Porsche Development Centre, Weissach"
         },
         {
           "day": "Sun 6 Dec",
@@ -411,6 +275,7 @@
     }
   ],
   "open": [
+    "McLaren: unused EW2537 Málaga → Stuttgart (4 Dec) and Sol Málaga Guadalmar (3–4 Dec) — let Rachel know",
     "Bali: Turkish tickets (Stuttgart → Bali, Bali → Valencia) — waiting for World of Travel to send them"
   ]
 }
