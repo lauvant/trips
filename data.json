@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "trips": [
     {
       "id": "noc",
@@ -125,6 +125,78 @@
           "status": "booked",
           "ref": "GVN2BM",
           "note": "Operated by Air France HOP · business · seat 1A"
+        }
+      ]
+    },
+    {
+      "id": "mclaren-london",
+      "name": "McLaren London",
+      "sub": "O2 London · United Autosports · Bilberry Farm",
+      "start": "2026-12-14",
+      "end": "2026-12-16",
+      "people": "",
+      "items": [
+        {
+          "day": "Mon 14 Dec",
+          "t": "flight",
+          "no": "EZY8010",
+          "al": "U2",
+          "from": "Valencia",
+          "fc": "VLC",
+          "to": "London Gatwick North",
+          "tc": "LGW",
+          "dep": "2026-12-14T11:55:00+01:00",
+          "arr": "2026-12-14T13:15:00+00:00",
+          "status": "booked",
+          "ref": "KDT35VJ",
+          "note": "easyJet"
+        },
+        {
+          "day": "Mon 14 Dec",
+          "t": "event",
+          "text": "O2 Event · London",
+          "note": "Be there by 17:45 · transfers Felix Hotel → O2 → Leeds arranged by Brand Experience (times TBC)"
+        },
+        {
+          "day": "Mon 14 Dec",
+          "t": "stay",
+          "name": "Thorpe Park Hotel, Leeds",
+          "status": "booked",
+          "note": "1 night · 1150 Century Way, Thorpe Park, Leeds LS15 8ZB"
+        },
+        {
+          "day": "Tue 15 Dec",
+          "t": "event",
+          "text": "United Autosports · office / seat fitting",
+          "note": "Then transfer to Bilberry Farm (TBC)"
+        },
+        {
+          "day": "Tue 15 Dec",
+          "t": "stay",
+          "name": "Bilberry Farm",
+          "status": "booked",
+          "note": "1 night"
+        },
+        {
+          "day": "Wed 16 Dec",
+          "t": "event",
+          "text": "Bilberry Farm shoot",
+          "note": "Then transfer to Manchester Airport (TBC)"
+        },
+        {
+          "day": "Wed 16 Dec",
+          "t": "flight",
+          "no": "FR4007",
+          "al": "FR",
+          "from": "Manchester",
+          "fc": "MAN",
+          "to": "Alicante",
+          "tc": "ALC",
+          "dep": "2026-12-16T19:35:00+00:00",
+          "arr": "2026-12-16T23:20:00+01:00",
+          "status": "booked",
+          "ref": "W87G9Q",
+          "note": "Ryanair"
         }
       ]
     },
@@ -268,12 +340,7 @@
       ]
     }
   ],
-  "plan": [
-    {
-      "name": "London (O2) + United Autosports",
-      "when": "Mon 14 – Wed 16 Dec"
-    }
-  ],
+  "plan": [],
   "open": [
     "McLaren: unused EW2537 Málaga → Stuttgart (4 Dec) and Sol Málaga Guadalmar (3–4 Dec) — let Rachel know",
     "Bali: Turkish tickets (Stuttgart → Bali, Bali → Valencia) — waiting for World of Travel to send them"
