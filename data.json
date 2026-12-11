@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "trips": [
     {
       "id": "noc",
@@ -140,16 +140,16 @@
           "day": "Mon 14 Dec",
           "t": "flight",
           "no": "EZY8010",
-          "al": "U2",
+          "al": "easyJet",
           "from": "Valencia",
           "fc": "VLC",
-          "to": "London Gatwick North",
+          "to": "London Gatwick (North Terminal)",
           "tc": "LGW",
           "dep": "2026-12-14T11:55:00+01:00",
-          "arr": "2026-12-14T13:15:00+00:00",
+          "arr": "2026-12-14T13:25:00+00:00",
           "status": "booked",
           "ref": "KDT35VJ",
-          "note": "easyJet"
+          "note": "seat 2C · large cabin bag · 1 x 23kg hold bag"
         },
         {
           "day": "Mon 14 Dec",
@@ -196,7 +196,7 @@
           "arr": "2026-12-16T23:20:00+01:00",
           "status": "booked",
           "ref": "W87G9Q",
-          "note": "Ryanair"
+          "note": "Ryanair · seat 02C · Checked bag 23kg · Fast Track · Priority · 2 cabin bags · Flexi Plus"
         }
       ]
     },
