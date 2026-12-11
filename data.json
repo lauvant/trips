@@ -338,6 +338,86 @@
           "note": "Turkish Airlines · economy"
         }
       ]
+    },
+    {
+      "id": "auto-2027-01-21",
+      "name": "Vanthoor · Valencia-Orlando-Alicante",
+      "sub": "",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "people": "",
+      "items": [
+        {
+          "day": "Thu 21 Jan",
+          "t": "flight",
+          "no": "AA 8597",
+          "al": "AA",
+          "from": "Valencia",
+          "fc": "VLC",
+          "to": "Madrid Terminal 4",
+          "tc": "MAD",
+          "dep": "2027-01-21T09:45:00+01:00",
+          "arr": "2027-01-21T10:50:00+01:00",
+          "status": "booked",
+          "ref": "FDCQYB",
+          "note": "Operated by Air Nostrum for Iberia · Bus/1st class"
+        },
+        {
+          "day": "Thu 21 Jan",
+          "t": "flight",
+          "no": "AA 8805",
+          "al": "AA",
+          "from": "Madrid Terminal 4S",
+          "fc": "MAD",
+          "to": "Orlando Terminal C",
+          "tc": "MCO",
+          "dep": "2027-01-21T12:20:00+01:00",
+          "arr": "2027-01-21T16:55:00-05:00",
+          "status": "booked",
+          "ref": "FDCQYB",
+          "note": "Operated by Iberia · Bus/1st class"
+        }
+      ]
+    },
+    {
+      "id": "auto-2027-02-01",
+      "name": "Vanthoor · Valencia-Orlando-Alicante",
+      "sub": "",
+      "start": "2027-02-01",
+      "end": "2027-02-02",
+      "people": "",
+      "items": [
+        {
+          "day": "Mon 1 Feb",
+          "t": "flight",
+          "no": "AA 8782",
+          "al": "AA",
+          "from": "Orlando Terminal C",
+          "fc": "MCO",
+          "to": "Madrid Terminal 4S",
+          "tc": "MAD",
+          "dep": "2027-02-01T18:30:00-05:00",
+          "arr": "2027-02-02T09:05:00+01:00",
+          "status": "booked",
+          "ref": "FDCQYB",
+          "note": "Operated by Iberia · Bus/1st class"
+        },
+        {
+          "day": "Tue 2 Feb",
+          "t": "flight",
+          "no": "AA 8609",
+          "al": "AA",
+          "from": "Madrid Terminal 4",
+          "fc": "MAD",
+          "to": "Alicante",
+          "tc": "ALC",
+          "dep": "2027-02-02T11:55:00+01:00",
+          "arr": "2027-02-02T13:10:00+01:00",
+          "status": "booked",
+          "ref": "FDCQYB",
+          "note": "Operated by Air Nostrum for Iberia · Bus/1st class"
+        }
+      ]
     }
   ],
   "plan": [],
