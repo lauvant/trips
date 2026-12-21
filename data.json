@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-21",
   "trips": [
     {
       "id": "noc",
@@ -416,6 +416,31 @@
           "status": "booked",
           "ref": "FDCQYB",
           "note": "Operated by Air Nostrum for Iberia · Bus/1st class"
+        }
+      ]
+    },
+    {
+      "id": "auto-2027-03-21",
+      "name": "New York · Doha",
+      "sub": "",
+      "start": "2027-03-21",
+      "end": "2027-03-22",
+      "people": "",
+      "items": [
+        {
+          "day": "Sun 21 Mar",
+          "t": "flight",
+          "no": "QR704",
+          "al": "QR",
+          "from": "New York, JFK Terminal 8",
+          "fc": "JFK",
+          "to": "Doha, Hamad International",
+          "tc": "DOH",
+          "dep": "2027-03-21T11:20:00-04:00",
+          "arr": "2027-03-22T06:30:00+03:00",
+          "status": "booked",
+          "ref": "MPNUHW",
+          "note": "Marketed as American Airlines AA8118 · operated by Qatar Airways · Business class · 2 pieces baggage · Boeing 777-200/300"
         }
       ]
     }
